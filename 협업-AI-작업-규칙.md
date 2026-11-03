@@ -58,7 +58,7 @@ flowchart LR
 > - Never: 서비스 화면을 `(sub)` 같은 별도 라우트 그룹에 둔다. (이유: `/`에 킷 웰컴 페이지가 나와 서비스 첫 화면이 가려졌다)
 > - Always: 브라우저 API를 쓰는 파일은 `"use client"`를 맨 위에 둔다. (이유: 서버 렌더링 중에는 `window`가 없다)
 
-새 문제를 겪으면 **harness 문서에 이유와 함께 추가**하고 `troubleshooting.xlsx`에 한 줄 기록합니다.
+새 문제를 겪으면 **harness 문서에 이유와 함께 추가**하고 `troubleshooting.xlsx`에 한 줄 기록합니다. 기록은 [트러블슈팅](트러블슈팅) 페이지에도 옮깁니다.
 
 ## 6. 사람이 AI와 일할 때의 요령
 
